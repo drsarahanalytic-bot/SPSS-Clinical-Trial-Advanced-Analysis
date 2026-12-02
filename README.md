@@ -5,9 +5,9 @@ Longitudinal clinical trial \& survival analysis in IBM SPSS (N = 300) evaluatin
 
 
 
-\## Executive Summary
+ Executive Summary
 
-This project presents an end-to-end longitudinal biostatistical evaluation of a two-arm clinical trial ($N = 300$) comparing an \*\*Intensive Treatment Protocol\*\* against \*\*Standard Care\*\* in patients with elevated baseline $\\text{HbA1c}$. Using \*\*IBM SPSS Statistics\*\*, the analysis validates patient adherence instrument reliability, models longitudinal glycemic response across three clinical visits, and quantifies time-to-relapse risk over a 24-month follow-up period.
+This project presents an end-to-end longitudinal biostatistical evaluation of a two-arm clinical trial ($N = 300$) comparing an \*\*Intensive Treatment Protocol\*\* against \*\*Standard Care\*\* in patients with elevated baseline $\\text{HbA1c}$. Using \*\*IBM SPSS Statistics, the analysis validates patient adherence instrument reliability, models longitudinal glycemic response across three clinical visits, and quantifies time-to-relapse risk over a 24-month follow-up period.
 
 
 
